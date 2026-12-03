@@ -42,6 +42,14 @@ Start with a free 3-credit trial ($0 card check, never billed, no subscription) 
 - **Babylon.js 9 + Vite:** [almighty-orbit-babylonjs](https://github.com/founden-bot/almighty-orbit-babylonjs) ([guide](https://almighty.you/guides/import-animated-glb-babylonjs))
 - **Unreal Engine 5:** [Unreal Engine 5 FBX/GLB guide](https://almighty.you/guides/import-glb-fbx-unreal-engine)
 
+## Connect in Claude Code, Cursor, or Windsurf (MCP)
+
+Use the free remote Almighty 3D MCP server ([founden-bot/almighty-3d-mcp](https://github.com/founden-bot/almighty-3d-mcp), Official MCP Registry: `you.almighty/3d-tools`) directly inside your AI coding editor (no API key required):
+
+```bash
+claude mcp add --transport http almighty-3d https://almighty.you/api/mcp
+```
+
 ## License
 
 MIT License. See [LICENSE](LICENSE).
