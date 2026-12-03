@@ -1,0 +1,47 @@
+# Almighty Orbit: Unity Animated FBX & GLB Starter (MIT)
+
+Drop-in animated 3D character starter for **Unity 2022.3 LTS** and **Unity 6**: includes the MIT-licensed **Orbit** character (`Orbit.fbx` plus `Idle.fbx` and `Wave.fbx` clips, and `orbit.glb`) alongside a ready-to-attach C# clip switcher (`OrbitClipPlayer.cs`).
+
+Full step-by-step walkthrough (embedded textures, Humanoid/Generic rig setup, URP/HDRP material extraction):
+https://almighty.you/guides/import-glb-fbx-unity
+
+## What is included
+
+- `Assets/AlmightyOrbit/Models/Orbit.fbx` - Skinned character mesh and skeleton (metres, Y-up, facing +Z)
+- `Assets/AlmightyOrbit/Models/Idle.fbx` - Named `Idle` animation clip (2.5s)
+- `Assets/AlmightyOrbit/Models/Wave.fbx` - Named `Wave` animation clip (2.4s)
+- `Assets/AlmightyOrbit/Models/orbit.glb` - Single merged GLB containing the mesh, skeleton, and both named clips (`Idle` and `Wave`) for projects using `com.unity.cloud.gltfast`
+- `Assets/AlmightyOrbit/Scripts/OrbitClipPlayer.cs` - Minimal C# `MonoBehaviour` that plays `Idle` on start and crossfades between `Idle` (`1`) and `Wave` (`2`)
+
+## Quick start in Unity
+
+1. Copy the `Assets/AlmightyOrbit/` folder into your Unity project's `Assets/` directory.
+2. Select `Orbit.fbx` in the Project window:
+   - **Rig** tab: choose `Generic` (or `Humanoid` for Mixamo retargeting) and click **Apply**.
+   - **Materials** tab: click **Extract Textures...** / **Extract Materials...** if your character embeds PBR maps.
+3. Create an **Animator Controller** with two states named `Idle` and `Wave` wired to the clips from `Idle.fbx` and `Wave.fbx` (set `Loop Time` on in the Animation tab).
+4. Drag `Orbit` into your scene, assign the Animator Controller to its `Animator`, and attach `OrbitClipPlayer.cs`.
+5. Press **Play**, then press `1` for `Idle` or `2` for `Wave`.
+
+## Convert your own GLB, VRM, or Mixamo FBX for Unity
+
+- **GLB / glTF / OBJ / VRM to binary FBX 7.4 (embedded PBR textures + animations):** https://almighty.you/glb-to-fbx?utm_source=github&utm_medium=readme&utm_campaign=unity-orbit
+- **Pack loose PNG/JPEG textures into an existing FBX:** https://almighty.you/fbx-embed-textures?utm_source=github&utm_medium=readme&utm_campaign=unity-orbit
+- **Inspect or Draco-compress GLB files locally in the browser (no upload):** https://almighty.you/tools?utm_source=github&utm_medium=readme&utm_campaign=unity-orbit
+
+## Generate original game characters & props in Almighty Studio
+
+Need a custom character or prop instead of stock placeholders? [Almighty Studio](https://almighty.you/?from=unity&utm_source=github&utm_medium=readme&utm_campaign=unity-orbit) turns a text prompt or concept art into a textured 3D model exported as **Web GLB**, **Draco Compact GLB**, **Mixamo-ready FBX** (with embedded PBR textures), and **STL**.
+
+Start with a free 3-credit trial ($0 card check, never billed, no subscription) or grab the [$5 Starter pack (10 credits / 6 models, one-time, prepaid cards accepted)](https://almighty.you/?buy=pack-10&utm_source=github&utm_medium=readme&utm_campaign=unity-orbit).
+
+## More engine starters (MIT)
+
+- **three.js + Vite:** [almighty-orbit-threejs](https://github.com/founden-bot/almighty-orbit-threejs) ([guide](https://almighty.you/mixamo-three-js))
+- **Godot 4:** [almighty-orbit-godot](https://github.com/founden-bot/almighty-orbit-godot) ([guide](https://almighty.you/guides/import-animated-glb-godot))
+- **Babylon.js 9 + Vite:** [almighty-orbit-babylonjs](https://github.com/founden-bot/almighty-orbit-babylonjs) ([guide](https://almighty.you/guides/import-animated-glb-babylonjs))
+- **Unreal Engine 5:** [Unreal Engine 5 FBX/GLB guide](https://almighty.you/guides/import-glb-fbx-unreal-engine)
+
+## License
+
+MIT License. See [LICENSE](LICENSE).
