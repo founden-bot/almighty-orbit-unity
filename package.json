@@ -1,0 +1,31 @@
+{
+  "name": "you.almighty.orbit",
+  "version": "1.2.0",
+  "displayName": "Almighty 3D Orbit Viewer",
+  "description": "Drop-in Unity 3D orbit camera and textured GLB/FBX preview setup for AI-generated, rigged, and animated game assets from Almighty 3D Studio.",
+  "unity": "2021.3",
+  "documentationUrl": "https://almighty.you/guides/import-glb-fbx-unity",
+  "changelogUrl": "https://github.com/founden-bot/almighty-orbit-unity/releases",
+  "licensesUrl": "https://github.com/founden-bot/almighty-orbit-unity/blob/main/LICENSE",
+  "license": "MIT",
+  "keywords": [
+    "3d",
+    "glb",
+    "fbx",
+    "orbit",
+    "camera",
+    "viewer",
+    "ai",
+    "game-assets",
+    "almighty"
+  ],
+  "author": {
+    "name": "Almighty",
+    "email": "hello@almighty.you",
+    "url": "https://almighty.you"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/founden-bot/almighty-orbit-unity.git"
+  }
+}
