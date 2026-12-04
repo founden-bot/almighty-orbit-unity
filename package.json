@@ -1,6 +1,6 @@
 {
   "name": "you.almighty.orbit",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "displayName": "Almighty 3D Orbit Viewer",
   "description": "Drop-in Unity 3D orbit camera and textured GLB/FBX preview setup for AI-generated, rigged, and animated game assets from Almighty 3D Studio.",
   "unity": "2021.3",
@@ -17,7 +17,10 @@
     "viewer",
     "ai",
     "game-assets",
-    "almighty"
+    "almighty",
+    "mcp",
+    "3d-models",
+    "unity-3d"
   ],
   "author": {
     "name": "Almighty",
