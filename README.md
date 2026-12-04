@@ -18,6 +18,12 @@ https://github.com/founden-bot/almighty-orbit-unity.git
 
 Package ID: `you.almighty.orbit` (`v1.2.0`).
 
+Or install via [OpenUPM](https://openupm.com/packages/you.almighty.orbit/):
+
+```bash
+openupm add you.almighty.orbit
+```
+
 ## What is included
 
 - `Assets/AlmightyOrbit/Models/Orbit.fbx` - Skinned character mesh and skeleton (metres, Y-up, facing +Z)
