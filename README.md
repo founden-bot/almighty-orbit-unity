@@ -5,6 +5,19 @@ Drop-in animated 3D character starter for **Unity 2022.3 LTS** and **Unity 6**: 
 Full step-by-step walkthrough (embedded textures, Humanoid/Generic rig setup, URP/HDRP material extraction):
 https://almighty.you/guides/import-glb-fbx-unity
 
+
+## Install via Unity Package Manager (UPM)
+
+1. Open **Window > Package Manager** in Unity (2021.3 LTS, 2022.3 LTS, or Unity 6).
+2. Click **+** > **Add package from git URL...**
+3. Paste:
+
+```text
+https://github.com/founden-bot/almighty-orbit-unity.git
+```
+
+Package ID: `you.almighty.orbit` (`v1.2.0`).
+
 ## What is included
 
 - `Assets/AlmightyOrbit/Models/Orbit.fbx` - Skinned character mesh and skeleton (metres, Y-up, facing +Z)
