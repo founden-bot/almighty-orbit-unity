@@ -132,3 +132,6 @@ All tools below run 100% client-side in your browser with no account and no serv
 - [Sketchfab Alternative (Zero-Upload Private GLB/FBX/USDZ Viewer)](https://almighty.you/sketchfab-alternative)
 - [Spline Alternative (Local GLB Compression & Web3D Prep)](https://almighty.you/spline-alternative)
 - [Browse All 170+ Free Zero-Upload Browser 3D Tools](https://almighty.you/tools)
+
+## Mixamo Humanoid Avatar Guide
+- [Mixamo to Unity 6 Humanoid Avatar, Missing Textures & Root Motion Fix](https://almighty.you/guides/mixamo-to-unity-humanoid-avatar-rig-fix) - Fix gray FBX materials, pack HDRP Mask Maps, share one Humanoid Avatar across clips, and drive Animator in C#.
