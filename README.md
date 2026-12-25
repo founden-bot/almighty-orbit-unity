@@ -146,3 +146,12 @@ Shipping 3D assets for a commercial game, WebGL client build, Shopify storefront
 - **Shopify & WebAR E-Commerce**: [Sub-4 MB Web GLB + Apple AR Quick Look USDZ pipeline & CC0 product samples](https://almighty.you/shopify-3d-models?utm_source=github&utm_medium=repo&utm_campaign=commercial_2026_12) (see also [founden-bot/almighty-shopify-ar-3d-starter](https://github.com/founden-bot/almighty-shopify-ar-3d-starter))
 - **CAD & STEP to Web 3D**: [Zero-upload WebAssembly STEP/IGES to GLB, USDZ & 3MF pipeline](https://almighty.you/cad-to-web-3d?utm_source=github&utm_medium=repo&utm_campaign=commercial_2026_12)
 - **Batch Folder Converter & AI Agent API**: [Unlimited batch passes](https://almighty.you/unlimited?utm_source=github&utm_medium=repo&utm_campaign=commercial_2026_12) · [Keyless MCP Server (`you.almighty/3d-tools`)](https://almighty.you/mcp?utm_source=github&utm_medium=repo&utm_campaign=commercial_2026_12) · [Pay-per-call HTTP 402 API ($1/model)](https://almighty.you/ai-3d-api?utm_source=github&utm_medium=repo&utm_campaign=commercial_2026_12)
+
+## Generate & Auto-Rig Custom Unity Characters (Preview Before You Pay)
+
+Need a custom rigged and animated Unity character (binary FBX 7.4 with embedded PBR textures + Humanoid skeleton, no monthly subscription)? All Almighty AI 3D tools now use **Look-First checkout** (inspect the 3D result first, pay only if you keep it, no account):
+
+- **Picture or description to rigged, animated 65-bone Unity character ($5, 10 moves, 1 free redo):** [almighty.you/game-characters](https://almighty.you/game-characters?utm_source=github&utm_medium=readme&utm_campaign=almighty_orbit_unity)
+- **Auto-rig quadrupeds, animals, or armored/arms-down meshes (free check, $2 Look-First):** [almighty.you/auto-rig-animal](https://almighty.you/auto-rig-animal?utm_source=github&utm_medium=readme&utm_campaign=almighty_orbit_unity)
+- **Paint PBR textures onto untextured FBX/GLB/OBJ meshes ($2 Look-First):** [almighty.you/ai-texture-3d-model](https://almighty.you/ai-texture-3d-model?utm_source=github&utm_medium=readme&utm_campaign=almighty_orbit_unity)
+- **Building a full game cast?** [$5 Starter Pack (6 models) or $15 Maker Pack (20 models)](https://almighty.you/pricing?utm_source=github&utm_medium=readme&utm_campaign=almighty_orbit_unity#packs).
