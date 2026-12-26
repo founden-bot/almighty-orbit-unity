@@ -155,3 +155,10 @@ Need a custom rigged and animated Unity character (binary FBX 7.4 with embedded 
 - **Auto-rig quadrupeds, animals, or armored/arms-down meshes (free check, $2 Look-First):** [almighty.you/auto-rig-animal](https://almighty.you/auto-rig-animal?utm_source=github&utm_medium=readme&utm_campaign=almighty_orbit_unity)
 - **Paint PBR textures onto untextured FBX/GLB/OBJ meshes ($2 Look-First):** [almighty.you/ai-texture-3d-model](https://almighty.you/ai-texture-3d-model?utm_source=github&utm_medium=readme&utm_campaign=almighty_orbit_unity)
 - **Building a full game cast?** [$5 Starter Pack (6 models) or $15 Maker Pack (20 models)](https://almighty.you/pricing?utm_source=github&utm_medium=readme&utm_campaign=almighty_orbit_unity#packs).
+
+## Blender 4.0-5.0 Export Audit Add-on & Commercial 3D Packs
+
+- **MIT Blender 4.0-5.0 GLB & Mixamo Prep Add-on:** Live Roblox 20K / WebGL 50K triangle audit, Z=0 ground normalize, one-click Draco GLB & embedded-texture FBX export — [download v1.1.0 on GitHub](https://github.com/founden-bot/almighty-blender-workflow/releases/tag/v1.1.0).
+- **Custom rigged & animated characters (4 for $15, inspect in 3D before paying):** [almighty.you/game-characters](https://almighty.you/game-characters)
+- **Commercial Maker & Studio credit packs ($15 for 10 models, $50 for 35 models, credits never expire):** [almighty.you/pricing#packs](https://almighty.you/pricing#packs)
+- **Studio monthly rollover plans ($29/mo+) & pay-per-call 3D API:** [almighty.you/studios](https://almighty.you/studios)
