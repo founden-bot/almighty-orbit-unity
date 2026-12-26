@@ -162,3 +162,11 @@ Need a custom rigged and animated Unity character (binary FBX 7.4 with embedded 
 - **Custom rigged & animated characters (4 for $15, inspect in 3D before paying):** [almighty.you/game-characters](https://almighty.you/game-characters)
 - **Commercial Maker & Studio credit packs ($15 for 10 models, $50 for 35 models, credits never expire):** [almighty.you/pricing#packs](https://almighty.you/pricing#packs)
 - **Studio monthly rollover plans ($29/mo+) & pay-per-call 3D API:** [almighty.you/studios](https://almighty.you/studios)
+
+
+## Q1 2027 Guides, Asset Packs & Studio Pro Plans
+
+- **Image to VRM & VRChat Avatar Makers Compared (PC + Quest):** https://almighty.you/guides/image-to-vrm-and-vrchat-avatar-comparison?utm_source=github&utm_medium=repo&utm_campaign=almighty_oss
+- **Custom Garry's Mod Playermodel Guide (Image, VRM, or MDL):** https://almighty.you/guides/make-custom-gmod-playermodel-from-image-or-mdl?utm_source=github&utm_medium=repo&utm_campaign=almighty_oss
+- **Commercial 3D Asset Packs & CC0 Samples:** https://almighty.you/3d-asset-packs?utm_source=github&utm_medium=repo&utm_campaign=almighty_oss
+- **Pricing & Studio Pro Plans ($15 10-model pack / $29-$249/mo rollover):** https://almighty.you/pricing?utm_source=github&utm_medium=repo&utm_campaign=almighty_oss
