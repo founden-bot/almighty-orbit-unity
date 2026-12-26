@@ -52,7 +52,7 @@ openupm add you.almighty.orbit
 
 Need a custom character or prop instead of stock placeholders? [Almighty Studio](https://almighty.you/?from=unity&utm_source=github&utm_medium=readme&utm_campaign=unity-orbit) turns a text prompt or concept art into a textured 3D model exported as **Web GLB**, **Draco Compact GLB**, **Mixamo-ready FBX** (with embedded PBR textures), and **STL**.
 
-Start with a free 3-credit trial ($0 card check, never billed, no subscription) or grab the [$5 Starter pack (10 credits / 6 models, one-time, prepaid cards accepted)](https://almighty.you/?buy=pack-10&utm_source=github&utm_medium=readme&utm_campaign=unity-orbit).
+Try [Photo to 3D ($2 see-it-first, no signup)](https://almighty.you/photo-to-3d-model?utm_source=github&utm_medium=readme&utm_campaign=unity-orbit), [Rigged Game Characters ($5 single, 4 for $15, 10 for $30)](https://almighty.you/game-characters?utm_source=github&utm_medium=readme&utm_campaign=unity-orbit), or grab the [$5 Starter pack (3 models, one-time, prepaid cards accepted)](https://almighty.you/?buy=pack-10&utm_source=github&utm_medium=readme&utm_campaign=unity-orbit).
 
 ## More engine starters (MIT)
 
