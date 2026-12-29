@@ -75,8 +75,8 @@ MIT License. See [LICENSE](LICENSE).
 
 ## Generate More Game-Ready Models or Prep in Blender
 
-- **Starter Pack (6 textured 3D models, $5 one-time, no subscription):** [Buy on Almighty Studio](https://almighty.you/?buy=pack-10)
-- **Maker Pack (20 textured 3D models, $15 one-time, credits never expire):** [Buy on Almighty Studio](https://almighty.you/?buy=pack-30)
+- **Starter Pack (3 textured 3D models, $5 one-time, no subscription):** [Buy on Almighty Studio](https://almighty.you/?buy=pack-10)
+- **Maker Pack (10 textured 3D models, $15 one-time, credits valid for 12 months):** [Buy on Almighty Studio](https://almighty.you/?buy=pack-30)
 - **Blender 4.x Add-on & Headless Batch CLI:** [founden-bot/almighty-blender-workflow](https://github.com/founden-bot/almighty-blender-workflow)
 - **MCP Server for Claude Code / Cursor / Windsurf (`you.almighty/3d-tools`):** `claude mcp add --transport http almighty-3d https://almighty.you/api/mcp` ([docs](https://almighty.you/mcp))
 
@@ -96,7 +96,7 @@ npx skills add founden-bot/almighty-orbit-unity
 ## Custom Rigged Characters & Studio Credits
 
 - **Playable CC0 rigged samples & custom characters ($29 each, 10 for $299)**: inspect the rigged Orc Cook (8.6K tris, 78 bones, 5 clips) and War Boar (7.3K tris, 37 bones, walk cycle), download free GLB + FBX, or order custom rigged characters from your concept art (48h delivery, Unity/Unreal/Godot/Roblox/Three.js ready): https://almighty.you/game-characters
-- **Generate your own 3D models ($5 one-time for 6 models, no signup wall)**: direct Stripe checkout, credits never expire, exports Full GLB, Web GLB, Draco GLB, Mixamo-ready FBX & STL with commercial rights: https://almighty.you/pricing#packs
+- **Generate your own 3D models ($5 one-time for 3 models, no signup wall)**: direct Stripe checkout, credits valid for 12 months, exports Full GLB, Web GLB, Draco GLB, Mixamo-ready FBX & STL with commercial rights: https://almighty.you/pricing#packs
 
 - **More free CC0 rigged game characters (Orc Cook + War Boar, GLB & FBX + engine scripts):** [founden-bot/free-rigged-game-characters](https://github.com/founden-bot/free-rigged-game-characters)
 ## Free Zero-Upload Browser 3D Tools
@@ -154,13 +154,13 @@ Need a custom rigged and animated Unity character (binary FBX 7.4 with embedded 
 - **Picture or description to rigged, animated 65-bone Unity character ($5, 10 moves, 1 free redo):** [almighty.you/game-characters](https://almighty.you/game-characters?utm_source=github&utm_medium=readme&utm_campaign=almighty_orbit_unity)
 - **Auto-rig quadrupeds, animals, or armored/arms-down meshes (free check, $2 Look-First):** [almighty.you/auto-rig-animal](https://almighty.you/auto-rig-animal?utm_source=github&utm_medium=readme&utm_campaign=almighty_orbit_unity)
 - **Paint PBR textures onto untextured FBX/GLB/OBJ meshes ($2 Look-First):** [almighty.you/ai-texture-3d-model](https://almighty.you/ai-texture-3d-model?utm_source=github&utm_medium=readme&utm_campaign=almighty_orbit_unity)
-- **Building a full game cast?** [$5 Starter Pack (6 models) or $15 Maker Pack (20 models)](https://almighty.you/pricing?utm_source=github&utm_medium=readme&utm_campaign=almighty_orbit_unity#packs).
+- **Building a full game cast?** [$5 Starter Pack (3 models) or $15 Maker Pack (10 models)](https://almighty.you/pricing?utm_source=github&utm_medium=readme&utm_campaign=almighty_orbit_unity#packs).
 
 ## Blender 4.0-5.0 Export Audit Add-on & Commercial 3D Packs
 
 - **MIT Blender 4.0-5.0 GLB & Mixamo Prep Add-on:** Live Roblox 20K / WebGL 50K triangle audit, Z=0 ground normalize, one-click Draco GLB & embedded-texture FBX export — [download v2.0.0 on GitHub](https://github.com/founden-bot/almighty-blender-workflow/releases/tag/v2.0.0).
 - **Custom rigged & animated characters (4 for $15, inspect in 3D before paying):** [almighty.you/game-characters](https://almighty.you/game-characters)
-- **Commercial Maker & Studio credit packs ($15 for 10 models, $50 for 35 models, credits never expire):** [almighty.you/pricing#packs](https://almighty.you/pricing#packs)
+- **Commercial Maker & Studio credit packs ($15 for 10 models, $50 for 35 models, credits valid for 12 months):** [almighty.you/pricing#packs](https://almighty.you/pricing#packs)
 - **Studio monthly rollover plans ($29/mo+) & pay-per-call 3D API:** [almighty.you/studios](https://almighty.you/studios)
 
 
